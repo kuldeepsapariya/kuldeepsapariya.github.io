@@ -1,1242 +1,1019 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Portfolio - Kuldeep Sapariya</title>
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuldeep Sapariya — Web Developer &amp; Laravel Specialist</title>
+  <meta name="description" content="Portfolio of Kuldeep Sapariya — Web Developer, Laravel Specialist, WordPress &amp; UI/UX Designer, and Content Writer from Gujarat, India." />
 
-    <!-- Favicons -->
-    <link href="assets/img/faviconn.png" rel="icon">
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('portfolio-theme') || 'system';
+        var resolved = theme === 'system'
+          ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+          : theme;
+        document.documentElement.classList.add(resolved);
+      } catch (e) {}
+    })();
+  </script>
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect">
-    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Favicon -->
+  <link rel="icon" href="assets/img/faviconn.png" />
 
-    <!-- Vendor CSS Files -->
-    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <!-- Main CSS File -->
-    <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/main.css" />
 </head>
+<body>
 
-<body class="index-page">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#home" class="nav-brand">Kuldeep Sapariya</a>
 
-    <header id="header" class="header d-flex align-items-center fixed-top">
-        <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+        <div class="nav-desktop">
+          <div class="nav-links">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </div>
 
-            <a href="index.html" class="logo d-flex align-items-center"></a>
-
-            <nav id="navmenu" class="navmenu">
-
-                <div class="profile-img">
-                    <img src="assets/img/profile/kuldeep-sapariya.png" alt="" class="img-fluid rounded-circle">
-                </div>
-
-                <a href="index.html" class="logo d-flex align-items-center justify-content-center active">
-                    <h1 class="sitename">Kuldeep Sapariya</h1>
-                </a>
-
-                <div class="social-links d-flex justify-content-center">
-                    <a href="https://x.com/KuldeepS821" target="_blank" class="twitter"><i class="bi bi-twitter-x"></i></a>
-                    <a href="https://www.facebook.com/kuldeep.sapariya.5" target="_blank" class="facebook"><i class="bi bi-facebook"></i></a>
-                    <a href="https://www.instagram.com/kuldeep_sapariya_/" target="_blank" class="instagram"><i class="bi bi-instagram"></i></a>
-                    <a href="https://www.linkedin.com/in/kuldeep-sapariya-14b1362b9/" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
-                </div>
-
-                <ul>
-                    <li><a href="#hero">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#resume">Resume</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-            </nav>
-
-        </div>
-    </header>
-
-    <main class="main">
-
-        <!-- Hero Section -->
-        <section id="hero" class="hero section">
-
-            <div class="container">
-                <div class="row g-0 align-items-center">
-
-                    <div class="col-lg-6 hero-content" data-aos="fade-right" data-aos-delay="100">
-                        <div class="content-wrapper">
-                            <h1 class="hero-title">Creative <br><span class="typed"
-                                    data-typed-items="Freelancer, UI/UX Designer, Web Developer, Content Writer"></span></h1>
-                            <p class="lead">Experienced web developer with a strong background in Laravel and PHP development, having built and maintained multiple web applications for diverse clients.</p>
-
-                            <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
-                                <div class="stat-item">
-                                    <span class="purecounter" data-purecounter-start="0" data-purecounter-end="10"
-                                        data-purecounter-duration="2">0</span>
-                                    <span class="stat-label">Projects Completed</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="purecounter" data-purecounter-start="0" data-purecounter-end="3"
-                                        data-purecounter-duration="2">0</span>
-                                    <span class="stat-label">Years Experience</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="purecounter" data-purecounter-start="0" data-purecounter-end="5"
-                                        data-purecounter-duration="2">0</span>
-                                    <span class="stat-label">Happy Clients</span>
-                                </div>
-                            </div>
-
-                            <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
-                                <a href="#portfolio" class="btn btn-primary">View My Work</a>
-                                <a href="#contact" class="btn btn-outline">Get In Touch</a>
-                            </div>
-
-                            <div class="col-lg-12 social-links" data-aos="fade-up" data-aos-delay="400">
-                                <a href="https://github.com/kuldeepsapariya" target="_blank"><i class="bi bi-github"></i></a>
-                                <a href="https://www.fiverr.com/kano_sapariya" target="_blank"><img class="icon-svg" src="assets/img/icons/fiverr-circle-svgrepo-com.svg" width="25" /></a>
-                                <a href="https://www.freelancer.com/u/kuldeeps84" target="_blank"><img src="assets/img/icons/freelancer-svgrepo-com.svg" width="25" /></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 hero-image" data-aos="fade-left" data-aos-delay="200">
-                        <div class="image-container">
-                            <div class="floating-elements">
-                                <div class="floating-card card-1" data-aos="zoom-in" data-aos-delay="300">
-                                    <i class="bi bi-palette"></i>
-                                    <span>UI/UX Design</span>
-                                </div>
-                                <div class="floating-card card-2" data-aos="zoom-in" data-aos-delay="400">
-                                    <i class="bi bi-code-slash"></i>
-                                    <span>Development</span>
-                                </div>
-                                <div class="floating-card card-3" data-aos="zoom-in" data-aos-delay="500">
-                                    <i class="bi bi-lightning"></i>
-                                    <span>Creative Ideas</span>
-                                </div>
-                            </div>
-                            <img src="assets/img/profile/kuldeep-sapariya.png" alt="Portfolio Hero"
-                                class="img-fluid hero-main-image">
-                            <div class="image-overlay"></div>
-                        </div>
-                    </div>
-
-                </div>
+          <!-- Theme Switcher -->
+          <div class="theme-wrapper" data-theme-menu>
+            <button type="button" class="icon-btn" aria-label="Toggle theme" data-theme-toggle>
+              <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </button>
+            <div class="theme-dropdown" data-theme-dropdown>
+              <button type="button" class="theme-option" data-set-theme="light">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                Light
+              </button>
+              <button type="button" class="theme-option" data-set-theme="dark">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                Dark
+              </button>
+              <button type="button" class="theme-option" data-set-theme="system">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                System
+              </button>
             </div>
-
-        </section><!-- /Hero Section -->
-
-        <!-- About Section -->
-        <section id="about" class="about section">
-
-            <!-- Section Title -->
-            <div class="container section-title">
-                <h2>About</h2>
-                <p>Experienced Web Developer with Laravel & Writing Expertise</p>
-            </div><!-- End Section Title -->
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row align-items-center">
-
-                    <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
-                        <div class="profile-image-wrapper">
-                            <div class="profile-image">
-                                <img src="assets/img/profile/kuldeep-sapariya.png" alt="Profile" class="img-fluid">
-                            </div>
-                            <div class="signature-section">
-                                 <h2>Kuldeep Sapariya</h2>
-                                <p class="quote">"Freelancer, Web Developer, Laravel Expert & Content Writer"</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
-                        <div class="about-content">
-                            <div class="intro">
-                                <h2>Hi, I'm Kuldeep - a Creative Developer</h2>
-                                <p>Experienced Web Developer and Laravel Specialist with strong skills in creating dynamic, responsive websites and web applications. Also proficient in content writing, delivering clear and engaging copy that enhances user experience and SEO performance.</p>
-                            </div>
-
-                            <div class="skills-grid">
-                                <div class="skill-item" data-aos="zoom-in" data-aos-delay="400">
-                                    <div class="skill-icon">
-                                        <i class="bi bi-palette"></i>
-                                    </div>
-                                    <h4>UI/UX Design</h4>
-                                    <p>Creative UI/UX Designer crafting user-friendly experiences</p>
-                                </div>
-                                <div class="skill-item" data-aos="zoom-in" data-aos-delay="450">
-                                    <div class="skill-icon">
-                                        <i class="bi bi-code-slash"></i>
-                                    </div>
-                                    <h4>Frontend Dev</h4>
-                                    <p>Creative Frontend Developer crafting modern web experiences</p>
-                                </div>
-                                <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
-                                    <div class="skill-icon">
-                                        <i class="bi bi-server"></i>
-                                    </div>
-                                    <h4>Backend Dev</h4>
-                                    <p>Building secure and scalable server-side solutions and database architectures</p>
-                                </div>
-                            </div>
-
-                            <div class="journey-timeline" data-aos="fade-up" data-aos-delay="300">
-                                <div class="timeline-item">
-                                    <div class="year">2023</div>
-                                    <div class="description">Web Developer Intern with 1 year of hands-on experience building dynamic and responsive websites.</div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="year">2024</div>
-                                    <div class="description">Developed a fully functional IPTV website with a user-friendly interface, seamless streaming, and secure payment integration.</div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="year">2025</div>
-                                    <div class="description">Launched a freelance career creating professional websites with user-friendly interfaces and secure payment integration.</div>
-                                </div>
-                            </div>
-
-                            <div class="cta-section" data-aos="fade-up" data-aos-delay="400">
-                                <div class="action-buttons">
-                                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
-                                    <a href="assets/img/resume/kuldeep-sapariya-resume.pdf" download class="btn btn-outline">Download Resume</a>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section><!-- /About Section -->
-
-        <!-- Skills Section -->
-        <section id="skills" class="skills section">
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row">
-                    <div class="col-lg-8">
-                        <div class="skills-grid">
-                            <div class="row g-4">
-                                <div class="col-md-6" data-aos="flip-left" data-aos-delay="200">
-                                    <div class="skill-card">
-                                        <div class="skill-header">
-                                            <i class="bi bi-code-slash"></i>
-                                            <h3>Frontend Development</h3>
-                                        </div>
-                                        <div class="skills-animation">
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">HTML/CSS</span>
-                                                    <span class="skill-percentage">95%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="95"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">JavaScript</span>
-                                                    <span class="skill-percentage">88%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="88"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">React.js</span>
-                                                    <span class="skill-percentage">82%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="82"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!-- End Frontend Card -->
-                                </div>
-
-                                <div class="col-md-6" data-aos="flip-left" data-aos-delay="300">
-                                    <div class="skill-card">
-                                        <div class="skill-header">
-                                            <i class="bi bi-server"></i>
-                                            <h3>Backend Development</h3>
-                                        </div>
-                                        <div class="skills-animation">
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">PHP</span>
-                                                    <span class="skill-percentage">78%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="78"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">Laravel</span>
-                                                    <span class="skill-percentage">75%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="75"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">MySQL</span>
-                                                    <span class="skill-percentage">72%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="72"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!-- End Backend Card -->
-                                </div>
-
-                                <div class="col-md-6" data-aos="flip-left" data-aos-delay="400">
-                                    <div class="skill-card">
-                                        <div class="skill-header">
-                                            <i class="bi bi-palette"></i>
-                                            <h3>Design &amp; Tools</h3>
-                                        </div>
-                                        <div class="skills-animation">
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">Figma</span>
-                                                    <span class="skill-percentage">85%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="85"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">Photoshop</span>
-                                                    <span class="skill-percentage">70%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="70"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">Canva</span>
-                                                    <span class="skill-percentage">68%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="68"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!-- End Design Card -->
-                                </div>
-
-                                <div class="col-md-6" data-aos="flip-left" data-aos-delay="500">
-                                    <div class="skill-card">
-                                        <div class="skill-header">
-                                            <i class="bi bi-cloud"></i>
-                                            <h3>Cloud &amp; DevOps</h3>
-                                        </div>
-                                        <div class="skills-animation">
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">Git</span>
-                                                    <span class="skill-percentage">90%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="90"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">AWS</span>
-                                                    <span class="skill-percentage">76%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="76"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                            <div class="skill-item">
-                                                <div class="skill-info">
-                                                    <span class="skill-name">Google</span>
-                                                    <span class="skill-percentage">73%</span>
-                                                </div>
-                                                <div class="skill-bar progress">
-                                                    <div class="progress-bar" role="progressbar" aria-valuenow="73"
-                                                        aria-valuemin="0" aria-valuemax="100"></div>
-                                                </div>
-                                            </div>
-
-                                        </div>
-                                    </div><!-- End DevOps Card -->
-                                </div>
-                            </div>
-                        </div><!-- End Skills Grid -->
-                    </div>
-
-                    <div class="col-lg-4">
-                        <div class="skills-summary" data-aos="fade-left" data-aos-delay="200">
-                            <h3>Professional Expertise</h3>
-                            <p>Skilled Web Developer with expertise in Laravel, WordPress, and website design. Experienced in creating dynamic, user-friendly web applications, admin panels, and professional websites with secure payment integration and seamless user experiences.</p>
-
-                            <div class="summary-stats">
-                                <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
-                                    <div class="stat-circle">
-                                        <i class="bi bi-trophy"></i>
-                                    </div>
-                                    <div class="stat-info">
-                                        <span class="stat-number">3+</span>
-                                        <span class="stat-label">Years Experience</span>
-                                    </div>
-                                </div>
-
-                                <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
-                                    <div class="stat-circle">
-                                        <i class="bi bi-diagram-3"></i>
-                                    </div>
-                                    <div class="stat-info">
-                                        <span class="stat-number">10+</span>
-                                        <span class="stat-label">Projects Completed</span>
-                                    </div>
-                                </div>
-
-                                <div class="stat-item" data-aos="zoom-in" data-aos-delay="500">
-                                    <div class="stat-circle">
-                                        <i class="bi bi-people"></i>
-                                    </div>
-                                    <div class="stat-info">
-                                        <span class="stat-number">5+</span>
-                                        <span class="stat-label">Happy Clients</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="skills-badges" data-aos="fade-up" data-aos-delay="600">
-                                <h4>Certifications</h4>
-                                <div class="badge-list">
-
-                                    <a href="https://www.hackerrank.com/certificates/35efc66a3a90" target="_blank" class="skill-badge">
-                                        HackerRank SQL
-                                    </a>
-
-                                    <a href="https://www.hackerrank.com/certificates/47af0377b73b" target="_blank" class="skill-badge">
-                                        HackerRank JavaScript
-                                    </a>
-
-                                    <!-- <a href="https://cloud.google.com/learn/certification" target="_blank" class="skill-badge">
-                                        Gemini Certified
-                                    </a> -->
-
-                                    <a href="https://www.udemy.com/certificate/UC-ce9d91cb-7448-4e98-9386-b8bcf8d15335/" target="_blank" class="skill-badge">
-                                        Freelance Mastery
-                                    </a>
-
-                                    <a href="https://www.udemy.com/certificate/UC-f3abb42c-8bcd-4fac-80ac-5bbe123a2721/" target="_blank" class="skill-badge">
-                                        Fiverr Freelancing
-                                    </a>
-
-                                </div>
-                            </div>
-                        </div><!-- End Skills Summary -->
-                    </div>
-                </div>
-
-            </div>
-
-        </section><!-- /Skills Section -->
-
-        <!-- Resume Section -->
-        <section id="resume" class="resume section">
-
-            <!-- Section Title -->
-            <div class="container section-title">
-                <h2>Resume</h2>
-            </div><!-- End Section Title -->
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row">
-                    <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
-                        <div class="experience-section">
-                            <div class="section-header">
-                                <h2><i class="bi bi-briefcase"></i> Professional Journey</h2>
-                                <p class="section-subtitle">Web Developer skilled in Laravel and WordPress, creating dynamic web apps, admin panels, and professional websites with user-friendly interfaces and secure integrations since 2023.</p>
-                            </div>
-
-                            <div class="experience-cards">
-                                <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
-                                    <div class="card-header">
-                                        <div class="role-info">
-                                            <h3>Laravel Developer — Roex Design</h3>
-                                            <h4>Laravel Developer</h4>
-                                        </div>
-                                        <span class="duration">Current (2026)</span>
-                                    </div>
-                                    <div class="card-body">
-                                        <p>Working as a Laravel Developer at Roex Design, developing and maintaining dynamic, scalable web applications and custom admin panels. Collaborating with the team to build clean, efficient back-end logic and integrate front-end components, while following modern Laravel best practices for code quality and performance.</p>
-                                    </div>
-                                </div>
-                                
-                                <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
-                                    <div class="card-header">
-                                        <div class="role-info">
-                                            <h3>Freelancer — Website Design</h3>
-                                            <h4>Website Design</h4>
-                                        </div>
-                                        <span class="duration">Current (2025)</span>
-                                    </div>
-                                    <div class="card-body">
-                                        <p>Designed and developed a professional freelancing platform from the ground up, featuring a user-friendly interface, secure payment integration, and efficient job posting and bidding functionality. Managed the project independently, delivering a seamless experience for both clients and freelancers.</p>
-                                    </div>
-                                </div>
-                                
-                                <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
-                                    <div class="card-header">
-                                        <div class="role-info">
-                                            <h3>Flutter App Developer — Aatman Infotech</h3>
-                                            <h4>Flutter Developer</h4>
-                                        </div>
-                                        <span class="duration">4 Months, 2025 - 2026</span>
-                                    </div>
-                                    <div class="card-body">
-                                        <p>Built a cross-platform mobile application using Flutter, developing responsive UI screens and implementing core app functionality. Worked as part of the development team to test features, fix bugs, and ensure a smooth, consistent user experience across devices.</p>
-                                        <!-- <ul class="achievements">
-                                            <li>Managed cross-functional teams of 15+ professionals</li>
-                                            <li>Implemented agile methodologies resulting in 40% efficiency gain</li>
-                                            <li>Led digital transformation initiatives worth $2M+</li>
-                                        </ul> -->
-                                    </div>
-                                </div>
-
-                                <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
-                                    <div class="card-header">
-                                        <div class="role-info">
-                                            <h3>Laravel Developer — Aatman Infotech</h3>
-                                            <h4>Website Design</h4>
-                                        </div>
-                                        <span class="duration">2025 - 2026</span>
-                                    </div>
-                                    <div class="card-body">
-                                        <p>Worked as a Laravel Developer for one year, building dynamic, efficient, and user-friendly web applications and admin panels using modern Laravel best practices. Contributed to backend architecture, database design, and API development across multiple client projects.</p>
-                                    </div>
-                                </div>
-
-                                <div class="experience-card" data-aos="zoom-in" data-aos-delay="500">
-                                    <div class="card-header">
-                                        <div class="role-info">
-                                            <h3>WordPress Developer — IPTV Website Design</h3>
-                                            <h4>IPTV Website Design</h4>
-                                        </div>
-                                        <span class="duration">2024 - 2025</span>
-                                    </div>
-                                    <div class="card-body">
-                                        <p>Developed a fully functional IPTV website featuring a user-friendly interface, seamless streaming capabilities, and secure payment integration. Managed the project end-to-end and successfully delivered the final product to the client on schedule.</p>
-                                    </div>
-                                </div>
-
-                                <div class="experience-card" data-aos="zoom-in" data-aos-delay="500">
-                                    <div class="card-header">
-                                        <div class="role-info">
-                                            <h3>Web Developer Intern</h3>
-                                            <h4>Web Developer</h4>
-                                        </div>
-                                        <span class="duration">2023 - 2024</span>
-                                    </div>
-                                    <div class="card-body">
-                                        <p>Gained one year of hands-on experience creating dynamic and user-friendly web applications. Assisted in building and testing website features, learning modern web development workflows and best practices under senior developer guidance.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
-                        <div class="education-section">
-                            <div class="section-header">
-                                <h2><i class="bi bi-mortarboard"></i> Academic Excellence</h2>
-                                <p class="section-subtitle">HSC from Gujarat Board and BCA from Saurashtra University. Pursuing M.Sc. in IT (2025–2027) to advance expertise in software development.</p>
-                            </div>
-
-                            <div class="education-timeline">
-                                <div class="timeline-track"></div>
-
-                                <div class="education-item" data-aos="slide-up" data-aos-delay="300">
-                                    <div class="timeline-marker"></div>
-                                    <div class="education-content">
-                                        <div class="degree-header">
-                                            <h3>Higher Secondary Certificate (HSC)</h3>
-                                            <span class="year">2020 - 2022</span>
-                                        </div>
-                                        <h4 class="institution">Gujarat Board</h4>
-                                        <p>We completed our Higher Secondary Certificate (HSC) under the Gujarat Board, demonstrating proficiency in our chosen subjects and meeting the academic standards set by the board.</p>
-                                    </div>
-                                </div>
-
-                                <div class="education-item" data-aos="slide-up" data-aos-delay="400">
-                                    <div class="timeline-marker"></div>
-                                    <div class="education-content">
-                                        <div class="degree-header">
-                                            <h3>Bachelor of Computer Applications</h3>
-                                            <span class="year">2022 - 2025</span>
-                                        </div>
-                                        <h4 class="institution">Saurashtra University</h4>
-                                        <p>We completed our Bachelor of Computer Applications (BCA) from Saurashtra University, gaining expertise in software development, programming, and IT fundamentals.</p>
-                                    </div>
-                                </div>
-
-                                <div class="education-item" data-aos="slide-up" data-aos-delay="500">
-                                    <div class="timeline-marker"></div>
-                                    <div class="education-content">
-                                        <div class="degree-header">
-                                            <h3>Master of Science in Information Technology</h3>
-                                            <span class="year">2025 - 2027</span>
-                                        </div>
-                                        <h4 class="institution">Saurashtra University</h4>
-                                        <p>Completed BCA from Saurashtra University with a strong foundation in software development and IT. Set to pursue M.Sc. in Information Technology (2025–2027) at the same university to further specialize.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-        </section><!-- /Resume Section -->
-
-        <!-- Services Section -->
-        <section id="services" class="services section">
-
-            <!-- Section Title -->
-            <div class="container section-title">
-                <h2>Services</h2>
-                <p>Web development, eCommerce, UI/UX, Laravel, security, hosting, content.</p>
-            </div><!-- End Section Title -->
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row g-4">
-
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                        <div class="service-item">
-                            <div class="icon">
-                                <i class="bi bi-code-slash"></i>
-                            </div>
-                            <h3>Web Development</h3>
-                            <p>I build fast, responsive, and user-friendly websites designed to enhance your brand’s online presence. Each project is crafted with clean code, modern design, and strong performance in mind.</p>
-                        </div>
-                    </div>
-                   
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                        <div class="service-item">
-                            <div class="icon">
-                                <i class="bi bi-shield-check"></i>
-                            </div>
-                            <h3>Web Security</h3>
-                            <p>Providing complete website security solutions, including malware removal, SSL setup, and ongoing monitoring to keep your data and users protected. My goal is to ensure your site remains safe, stable, and fully protected 24/7.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                        <div class="service-item">
-                            <div class="icon">
-                                <i class="bi bi-cloud-arrow-up"></i>
-                            </div>
-                            <h3>Web Hosting</h3>
-                            <p>Providing secure, scalable, and high-speed hosting services tailored to support your website’s growth and performance needs. I ensure seamless uptime, fast loading speeds, and top-tier data protection.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="service-item">
-                            <div class="icon">
-                                <i class="bi bi-server"></i>
-                            </div>
-                            <h3>Wordpress Website Migration</h3>
-                            <p>Seamlessly migrate your website to a new host or domain with zero downtime or data loss. All files, databases, and SEO settings are securely preserved for a smooth, reliable, and hassle-free transition.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                        <div class="service-item">
-                            <div class="icon">
-                                <i class="bi bi-cpu"></i>
-                            </div>
-                            <h3>E-Commerce Website</h3>
-                            <p>I develop secure, high-performing eCommerce websites with modern design, seamless checkout, and integrated payment gateways - helping businesses boost sales, enhance user experience, and grow online effortlessly.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="service-item">
-                            <div class="icon">
-                                <i class="bi bi-gear"></i>
-                            </div>
-                            <h3>Content Writer</h3>
-                            <p>I create engaging, SEO-optimized content for websites, blogs, and marketing materials, effectively communicating your brand’s message and connecting with your audience to drive meaningful results.</p>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section><!-- /Services Section -->
-
-        <!-- Portfolio Section -->
-        <section id="portfolio" class="portfolio section">
-
-            <!-- Section Title -->
-            <div class="container section-title">
-                <h2>Portfolio</h2>
-                <p>Showcasing my work in Web Development, Web Security, Web Hosting, UI/UX, E-Commerce, and Content Writing.</p>
-            </div><!-- End Section Title -->
-
-            <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-                    <div class="row g-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
-
-                        <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/avcf.png" class="img-fluid" alt=""
-                                        loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">Web Development</div>
-                                            <h3 class="entry-title">AVCFUSA - Make a Donation</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/avcf.png" class="glightbox"
-                                                    data-gallery="portfolio-gallery-web"
-                                                    data-glightbox="title: AVCFUSA - Make a Donation; description: I built the AVCFUSA.org website using HTML, CSS, JavaScript, and PHP to create a dynamic, responsive, and user-friendly experience for an international faith-based organization. The project highlights clean design, optimized performance, and seamless content management.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div>
-
-                        <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item ">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/bestusaiptv.png" class="img-fluid" alt=""
-                                        loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">WordPress Development</div>
-                                            <h3 class="entry-title">BestUSA IPTV</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/bestusaiptv.png" class="glightbox"
-                                                    data-gallery="portfolio-gallery-wordpress"
-                                                    data-glightbox="title: BestUSA IPTV; description: I developed BestUSAIPTV.net using WordPress, focusing on a professional layout, optimized speed, and responsive design. The platform promotes IPTV services, integrates subscription options, and ensures seamless user navigation for improved engagement and conversions.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div>
-
-                        <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/blackspiderstreams.png" class="img-fluid" alt=""
-                                        loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">WordPress Development</div>
-                                            <h3 class="entry-title">BlackSpider Streams</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/blackspiderstreams.png" class="glightbox"
-                                                    data-gallery="portfolio-gallery-wordpress"
-                                                    data-glightbox="title: BlackSpider Streams; description: I built BlackSpiderStreams.com using WordPress to deliver a high-quality IPTV and streaming service platform. The site features a sleek, dark-themed interface, responsive design, integrated pricing plans, and user-friendly navigation to enhance customer engagement and streamline subscriptions.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div>
-
-                        <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/iptvotts.png" class="img-fluid" alt=""
-                                        loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">WordPress Development</div>
-                                            <h3 class="entry-title">IPTVOTTS</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/iptvotts.png" class="glightbox"
-                                                    data-gallery="portfolio-gallery-wordpress"
-                                                    data-glightbox="title: IPTVOTTS; description: I designed and developed IPTVOTTS.com using WordPress to promote IPTV and OTT streaming services. The website features a clean, modern design with responsive layouts, optimized speed, and integrated subscription management, ensuring an engaging user experience across all devices.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div>
-
-                        <!-- <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/sampad.png" class="img-fluid" alt=""
-                                        loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">Laravel Development</div>
-                                            <h3 class="entry-title">Sampad Finserv – Smart Financial Planning & Investment Calculators</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/sampad.png" class="glightbox"
-                                                    data-gallery="portfolio-gallery-laravel"
-                                                    data-glightbox="title: Sampad Finserv – Smart Financial Planning & Investment Calculators; description: Sampad is a Laravel-based financial planning platform offering a range of smart investment and insurance calculators, including SIP, SWP, Lumpsum, and Retirement tools, helping users make informed financial decisions easily.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div>
-
-                        <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/wepass.png" class="img-fluid" alt="WePass Project" loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">Laravel Development</div>
-                                            <h3 class="entry-title">WePass</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/wepass.png" 
-                                                class="glightbox" 
-                                                data-gallery="portfolio-gallery-laravel"
-                                                data-glightbox="title: WePass – Digital Gift Card & Payment Platform; description: WePass is a Laravel-based digital platform for buying, sending, and redeeming gift cards, offering a secure, fast, and user-friendly experience for effortless online gifting and payments.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div>
-
-                        <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/dharro.png" class="img-fluid" alt="Dharro Project" loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">Laravel Development</div>
-                                            <h3 class="entry-title">Dharro</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/dharro.png"
-                                                class="glightbox"
-                                                data-gallery="portfolio-gallery-laravel"
-                                                data-glightbox="title: Dharro – Modern eCommerce & Business Platform; description: Dharro is a Laravel-powered eCommerce website offering a modern, fast, and secure online shopping experience with a sleek, user-friendly interface.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div>
-
-                        <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item">
-                            <article class="portfolio-entry">
-                                <figure class="entry-image">
-                                    <img src="assets/img/portfolio/sforce.png" class="img-fluid" alt="SForce Services Project" loading="lazy">
-                                    <div class="entry-overlay">
-                                        <div class="overlay-content">
-                                            <div class="entry-meta">Laravel Development</div>
-                                            <h3 class="entry-title">SForce Services</h3>
-                                            <div class="entry-links">
-                                                <a href="assets/img/portfolio/sforce.png"
-                                                class="glightbox"
-                                                data-gallery="portfolio-gallery-laravel"
-                                                data-glightbox="title: SForce Services – IT Solutions & Business Consulting Platform; description: SForce Services is a Laravel-powered business solutions website providing IT consulting, digital transformation, and technology-driven services with a modern, professional design.">
-                                                    <i class="bi bi-arrows-angle-expand"></i>
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </figure>
-                            </article>
-                        </div> -->
-
-                    </div><!-- End Portfolio Container -->
-
-                </div>
-
-            </div>
-
-        </section><!-- /Portfolio Section -->
-
-        <!-- Testimonials Section -->
-        <section id="testimonials" class="testimonials section">
-            <!-- Section Title -->
-            <div class="container section-title">
-                <h2>Testimonials</h2>
-                <p>Hear from my clients and collaborators about their experience working with me.</p>
-            </div><!-- End Section Title -->
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row">
-                    <div class="col-12">
-
-                        <div class="testimonials-container">
-                            <div class="swiper testimonials-slider init-swiper" data-aos="fade-up" data-aos-delay="400">
-                                <script type="application/json" class="swiper-config">
-                                    {
-                                        "loop": true,
-                                        "speed": 600,
-                                        "autoplay": {
-                                            "delay": 5000
-                                        },
-                                        "slidesPerView": 1,
-                                        "spaceBetween": 30,
-                                        "pagination": {
-                                            "el": ".swiper-pagination",
-                                            "type": "bullets",
-                                            "clickable": true
-                                        },
-                                        "breakpoints": {
-                                            "768": {
-                                                "slidesPerView": 2
-                                            },
-                                            "992": {
-                                                "slidesPerView": 3
-                                            }
-                                        }
-                                    }
-                                </script>
-
-                                <div class="swiper-wrapper">
-                                    <div class="swiper-slide">
-                                        <div class="testimonial-item">
-                                            <div class="stars">
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-half"></i>
-                                            </div>
-                                            <p>"Really Really Good! The website was delivered exactly as promised. The design is modern, user-friendly, and fully functional. The communication was smooth, and the project was completed on time. Highly recommend for anyone looking for a professional IPTV website!"</p>
-                                            <div class="testimonial-profile">
-                                                <img src="assets/img/person/blackspider.png" alt="Reviewer"
-                                                    class="img-fluid rounded-circle">
-                                                <div>
-                                                    <h3>Black Spider</h3>
-                                                    <h4>Caribbean Netherlands</h4>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!-- End testimonial item -->
-
-                                    <div class="swiper-slide">
-                                        <div class="testimonial-item">
-                                            <div class="stars">
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                            </div>
-                                            <p>“Kuldeep developed our website using HTML, CSS, and PHP, creating a clean, responsive, and fully functional site with Stripe payment gateway integration. The project was delivered on time, with excellent communication and attention to detail. The experience was smooth and professional.”</p>
-                                            <div class="testimonial-profile">
-                                                <img src="assets/img/person/avcf.jpeg" alt="Reviewer"
-                                                    class="img-fluid rounded-circle">
-                                                <div>
-                                                    <h3>Avcf Usa</h3>
-                                                    <h4>Folsom, CA, USA</h4>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!-- End testimonial item -->
-
-                                    <div class="swiper-slide">
-                                        <div class="testimonial-item">
-                                            <div class="stars">
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                            </div>
-                                            <p>"I had the pleasure of working with Kuldeep, and I must say, his writing skills are truly good. His ability to craft well-researched, engaging, and insightful articles is commendable. Each piece is not only informative but also structured in a way that keeps the reader’s interest intact from start to finish."</p>
-                                            <div class="testimonial-profile">
-                                                <img src="assets/img/person/digital.png" alt="Reviewer"
-                                                    class="img-fluid rounded-circle">
-                                                <div>
-                                                    <h3>Bhaskarm</h3>
-                                                    <h4>India</h4>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!-- End testimonial item -->
-
-                                    <div class="swiper-slide">
-                                        <div class="testimonial-item">
-                                            <div class="stars">
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-fill"></i>
-                                                <i class="bi bi-star-half"></i>
-                                            </div>
-                                            <p>“Kuldeep developed our IPTV website using WordPress with a user-friendly interface, seamless streaming, and secure payment integration. The project was delivered on time, with excellent communication and professional expertise. The experience was smooth and satisfying.”</p>
-                                            <div class="testimonial-profile">
-                                                <img src="assets/img/person/iptvotts.png" alt="Reviewer"
-                                                    class="img-fluid rounded-circle">
-                                                <div>
-                                                    <h3>Iptv Otts</h3>
-                                                    <h4>India</h4>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!-- End testimonial item -->
-
-                                </div>
-                                <div class="swiper-pagination"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section><!-- /Testimonials Section -->
-
-        <!-- Faq Section -->
-        <section id="faq" class="faq section">
-
-            <!-- Section Title -->
-            <div class="container section-title">
-                <h2>Faqs</h2>
-            </div><!-- End Section Title -->
-
-            <div class="container">
-
-                <div class="row justify-content-center">
-
-                    <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
-
-                        <div class="faq-container">
-
-                            <div class="faq-item faq-active">
-                                <h3>1. What services do you offer?</h3>
-                                <div class="faq-content">
-                                    <p>I provide comprehensive web solutions including web development, website redesign, website maintenance, UI/UX design, Laravel software development, web security, and web hosting services.</p>
-                                </div>
-                                <i class="faq-toggle bi bi-chevron-right"></i>
-                            </div><!-- End Faq item-->
-
-                            <div class="faq-item">
-                                <h3>2. How long does it take to develop a website?</h3>
-                                <div class="faq-content">
-                                    <p>The timeline depends on the project size and complexity. A simple website may take 1–2 weeks, while more complex projects or custom web applications may take 4–6 weeks or more.</p>
-                                </div>
-                                <i class="faq-toggle bi bi-chevron-right"></i>
-                            </div><!-- End Faq item-->
-
-                            <div class="faq-item">
-                                <h3>3. Do you offer website redesign services?</h3>
-                                <div class="faq-content">
-                                    <p>Yes! I specialize in redesigning websites to improve performance, aesthetics, user experience, and responsiveness while keeping your brand identity intact.</p>
-                                </div>
-                                <i class="faq-toggle bi bi-chevron-right"></i>
-                            </div><!-- End Faq item-->
-
-                            <div class="faq-item">
-                                <h3>4. Can you maintain and update my website after development?</h3>
-                                <div class="faq-content">
-                                    <p>Absolutely. I provide ongoing website maintenance, including content updates, security monitoring, bug fixes, and performance optimization.</p>
-                                </div>
-                                <i class="faq-toggle bi bi-chevron-right"></i>
-                            </div><!-- End Faq item-->
-
-                            <div class="faq-item">
-                                <h3>5. Do you ensure website security?</h3>
-                                <div class="faq-content">
-                                    <p>Yes, I implement security best practices, including SSL integration, protection against malware, secure coding standards, and regular updates to keep your website safe.</p>
-                                </div>
-                                <i class="faq-toggle bi bi-chevron-right"></i>
-                            </div><!-- End Faq item-->
-
-                            <div class="faq-item">
-                                <h3>6. Do you provide web hosting and domain setup?</h3>
-                                <div class="faq-content">
-                                    <p>Yes, I offer reliable web hosting and domain setup services, ensuring your website is fast, secure, and always accessible.</p>
-                                </div>
-                                <i class="faq-toggle bi bi-chevron-right"></i>
-                            </div><!-- End Faq item-->
-
-                        </div>
-
-                    </div><!-- End Faq Column-->
-
-                </div>
-
-            </div>
-
-        </section><!-- /Faq Section -->
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact section light-background">
-
-            <!-- Section Title -->
-            <div class="container section-title">
-                <h2>Contact</h2>
-            </div><!-- End Section Title -->
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row g-4 g-lg-5">
-                    <div class="col-lg-5">
-                        <div class="info-box" data-aos="fade-up" data-aos-delay="200">
-                            <h3>Contact Info</h3>
-                            <p>Always here to help! Reach out via message or email for questions, project ideas, or collaboration opportunities. I’m happy to assist and respond promptly.</p>
-
-                            <div class="info-item" data-aos="fade-up" data-aos-delay="300">
-                                <div class="icon-box">
-                                    <i class="bi bi-geo-alt"></i>
-                                </div>
-                                <div class="content">
-                                    <h4>Our Location</h4>
-                                    <p>Rajkot, Gujarat, India</p>
-                                </div>
-                            </div>
-
-                            <div class="info-item" data-aos="fade-up" data-aos-delay="400">
-                                <div class="icon-box">
-                                    <i class="bi bi-telephone"></i>
-                                </div>
-                                <div class="content">
-                                    <h4>Phone Number</h4>
-                                    <p><a href="https://wa.me/919426062821" target="_blank">+91 94260 62821</a></p>
-                                </div>
-                            </div>
-
-                            <div class="info-item" data-aos="fade-up" data-aos-delay="500">
-                                <div class="icon-box">
-                                    <i class="bi bi-envelope"></i>
-                                </div>
-                                <div class="content">
-                                    <h4>Email Address</h4>
-                                    <p><a href="mailto:kuldeepsapariya821@gmail.com">kuldeepsapariya821@gmail.com</a></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-7">
-                        <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
-                            <img src="assets/img/services/5124556.jpg" alt="Contact Image" class="img-fluid w-100" style="max-height: 500px; object-fit: cover;" data-aos="fade-up" data-aos-delay="200" >
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-        </section><!-- /Contact Section -->
-
-    </main>
-
-    <footer id="footer" class="footer dark-background">
-
-        <div class="container">
-            <div class="copyright text-center ">
-                <p>© <span>Copyright</span> <strong class="px-1 sitename">Kuldeep Sapariya</strong> <span>All Rights
-                        Reserved</span></p>
-            </div>
-            <div class="social-links d-flex justify-content-center">
-                <a href="https://x.com/KuldeepS821" target="_blank"><i class="bi bi-twitter-x"></i></a>
-                <a href="https://www.facebook.com/kuldeep.sapariya.5" target="_blank"><i class="bi bi-facebook"></i></a>
-                <a href="https://www.instagram.com/kuldeep_sapariya_/" target="_blank"><i class="bi bi-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/kuldeep-sapariya-14b1362b9/" target="_blank"><i class="bi bi-linkedin"></i></a>
-            </div>
+          </div>
         </div>
 
-    </footer>
+        <!-- Mobile Actions -->
+        <div class="nav-mobile-actions">
+          <div class="theme-wrapper" data-theme-menu>
+            <button type="button" class="icon-btn" aria-label="Toggle theme" data-theme-toggle>
+              <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </button>
+            <div class="theme-dropdown" data-theme-dropdown>
+              <button type="button" class="theme-option" data-set-theme="light">Light</button>
+              <button type="button" class="theme-option" data-set-theme="dark">Dark</button>
+              <button type="button" class="theme-option" data-set-theme="system">System</button>
+            </div>
+          </div>
 
-    <!-- Scroll Top -->
-    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-            class="bi bi-arrow-up-short"></i></a>
+          <button type="button" class="icon-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+            <svg id="menu-icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            <svg id="menu-icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
 
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
-    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-    <script src="assets/vendor/typed.js/typed.umd.js"></script>
-    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <!-- Mobile Menu -->
+    <div class="nav-mobile-menu" id="mobile-menu">
+      <a href="#home" class="nav-mobile-link">Home</a>
+      <a href="#skills" class="nav-mobile-link">Skills</a>
+      <a href="#experience" class="nav-mobile-link">Experience</a>
+      <a href="#projects" class="nav-mobile-link">Projects</a>
+      <a href="#services" class="nav-mobile-link">Services</a>
+      <a href="#contact" class="nav-mobile-link">Contact</a>
+    </div>
+  </nav>
 
-    <!-- Main JS File -->
-    <script src="assets/js/main.js"></script>
+  <main>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17840273614"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        
-        gtag('config', 'AW-17840273614');
-    </script>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        <div class="hero-grid-lines">
+          <div></div><div></div><div></div><div></div><div></div><div></div>
+          <div></div><div></div><div></div><div></div><div></div><div></div>
+        </div>
+      </div>
 
-    <!-- Event snippet for Page view conversion page -->
-    <script>
-        gtag('event', 'conversion', {'send_to': 'AW-17840273614/pkjnCNCIzdkbEM7x87pC'});
-    </script>
+      <div class="container">
+        <div class="hero-content-grid">
 
+          <!-- Left Column -->
+          <div class="hero-text">
+            <div class="hero-badge-wrap">
+              <span class="badge badge-status">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                Available for Work
+              </span>
+            </div>
+
+            <div>
+              <h1 class="hero-title">
+                <span>Hello, I'm</span>
+                <span class="hero-name-gradient">Kuldeep Sapariya</span>
+              </h1>
+            </div>
+
+            <div>
+              <p class="hero-lead">
+                Web Developer &amp; Laravel Specialist crafting digital experiences with
+                <span class="hero-highlight">3+ years</span> of expertise.
+              </p>
+              <p class="hero-sublead" style="margin-top: 0.75rem;">
+                Specializing in Laravel, PHP, WordPress, UI/UX design, and scalable web solutions that drive business growth.
+              </p>
+            </div>
+
+            <div class="hero-actions">
+              <a href="assets/img/resume/kuldeep-sapariya-resume.pdf" download class="btn btn-primary btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                Download Resume
+              </a>
+              <a href="#projects" class="btn btn-outline btn-lg">View My Work</a>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com/kuldeepsapariya" target="_blank" rel="noopener" class="social-circle" aria-label="GitHub" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/kuldeep-sapariya-14b1362b9/" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn" title="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="mailto:kuldeepsapariya821@gmail.com" class="social-circle" aria-label="Email" title="Email">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </a>
+              <a href="https://x.com/KuldeepS821" target="_blank" rel="noopener" class="social-circle" aria-label="X (Twitter)" title="X (Twitter)">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="https://www.fiverr.com/kano_sapariya" target="_blank" rel="noopener" class="social-circle" aria-label="Fiverr" title="Fiverr">
+                <img src="assets/img/icons/fiverr-circle-svgrepo-com.svg" alt="Fiverr" width="20" height="20" />
+              </a>
+              <a href="https://www.freelancer.com/u/kuldeeps84" target="_blank" rel="noopener" class="social-circle" aria-label="Freelancer" title="Freelancer">
+                <img src="assets/img/icons/freelancer-svgrepo-com.svg" alt="Freelancer" width="20" height="20" />
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div>
+                <div class="stat-value">10+</div>
+                <div class="stat-label">Projects Completed</div>
+              </div>
+              <div>
+                <div class="stat-value">3+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div>
+                <div class="stat-value">5+</div>
+                <div class="stat-label">Happy Clients</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="hero-visual">
+            <div class="avatar-stage">
+              <div class="avatar-glow-1"></div>
+              <div class="avatar-glow-2"></div>
+              <div class="avatar-frame">
+                <img src="assets/img/profile/kuldeep-sapariya.png" alt="Kuldeep Sapariya — Web Developer &amp; Laravel Specialist" />
+              </div>
+              <div class="avatar-status-pill">
+                <span class="status-dot"></span>
+                <span>Available for hire</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <a href="#skills" class="scroll-indicator" aria-label="Scroll to explore">
+        <span>Scroll to explore</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container container-md">
+        <div class="section-header reveal">
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Comprehensive expertise across modern web development, Laravel backend architecture, WordPress, UI/UX design, and cloud deployment.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                Frontend Development
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="badge-group">
+                <span class="badge badge-secondary">HTML5</span>
+                <span class="badge badge-secondary">CSS3</span>
+                <span class="badge badge-secondary">JavaScript</span>
+                <span class="badge badge-secondary">React.js</span>
+                <span class="badge badge-secondary">Bootstrap</span>
+                <span class="badge badge-secondary">Responsive UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+                Backend &amp; Databases
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="badge-group">
+                <span class="badge badge-secondary">PHP</span>
+                <span class="badge badge-secondary">Laravel</span>
+                <span class="badge badge-secondary">MySQL</span>
+                <span class="badge badge-secondary">REST APIs</span>
+                <span class="badge badge-secondary">Admin Panels</span>
+                <span class="badge badge-secondary">Stripe / Payments</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                CMS &amp; E-Commerce
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="badge-group">
+                <span class="badge badge-secondary">WordPress</span>
+                <span class="badge badge-secondary">WooCommerce</span>
+                <span class="badge badge-secondary">IPTV Platforms</span>
+                <span class="badge badge-secondary">Site Migration</span>
+                <span class="badge badge-secondary">Speed Optimization</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                Design &amp; UI/UX
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="badge-group">
+                <span class="badge badge-secondary">Figma</span>
+                <span class="badge badge-secondary">Photoshop</span>
+                <span class="badge badge-secondary">Canva</span>
+                <span class="badge badge-secondary">UI/UX Prototyping</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                Cloud, Security &amp; Tools
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="badge-group">
+                <span class="badge badge-secondary">Git &amp; GitHub</span>
+                <span class="badge badge-secondary">AWS</span>
+                <span class="badge badge-secondary">Web Hosting</span>
+                <span class="badge badge-secondary">SSL &amp; Malware Removal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                Mobile &amp; Content
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="badge-group">
+                <span class="badge badge-secondary">Flutter</span>
+                <span class="badge badge-secondary">Cross-Platform UI</span>
+                <span class="badge badge-secondary">SEO Content Writing</span>
+                <span class="badge badge-secondary">Technical Blogging</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="reveal" style="margin-top: 2.5rem; text-align: center;">
+          <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-bottom: 0.85rem; font-weight: 500;">Verified Certifications</p>
+          <div class="badge-group" style="justify-content: center;">
+            <a href="https://www.hackerrank.com/certificates/35efc66a3a90" target="_blank" rel="noopener" class="badge badge-outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              HackerRank SQL
+            </a>
+            <a href="https://www.hackerrank.com/certificates/47af0377b73b" target="_blank" rel="noopener" class="badge badge-outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              HackerRank JavaScript
+            </a>
+            <a href="https://www.udemy.com/certificate/UC-ce9d91cb-7448-4e98-9386-b8bcf8d15335/" target="_blank" rel="noopener" class="badge badge-outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              Freelance Mastery (Udemy)
+            </a>
+            <a href="https://www.udemy.com/certificate/UC-f3abb42c-8bcd-4fac-80ac-5bbe123a2721/" target="_blank" rel="noopener" class="badge badge-outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              Fiverr Freelancing (Udemy)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience & Education Section -->
+    <section id="experience" class="section">
+      <div class="container container-sm">
+        <div class="section-header reveal">
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">
+            Building dynamic Laravel web applications, admin panels, Flutter mobile apps, and high-converting WordPress websites since 2023.
+          </p>
+        </div>
+
+        <div class="stack-6">
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h3 class="card-title">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Laravel Developer
+                  </h3>
+                  <p class="exp-company">Roex Design</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                    Current (2026)
+                  </span>
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Gujarat, India
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc">
+                Developing and maintaining dynamic, scalable web applications and custom admin panels. Collaborating with the team to build clean, efficient back-end logic and integrate front-end components following modern Laravel best practices.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-outline">Laravel</span>
+                <span class="badge badge-outline">PHP</span>
+                <span class="badge badge-outline">MySQL</span>
+                <span class="badge badge-outline">Admin Panels</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h3 class="card-title">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Freelancer — Website Design &amp; Development
+                  </h3>
+                  <p class="exp-company">Independent / Fiverr &amp; Freelancer</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                    2025 - Present
+                  </span>
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Remote
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc">
+                Designed and developed professional client websites and a freelancing platform from the ground up, featuring user-friendly interfaces, secure payment integration, and responsive layouts delivered end-to-end.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-outline">Website Design</span>
+                <span class="badge badge-outline">Payment Gateways</span>
+                <span class="badge badge-outline">UI/UX</span>
+                <span class="badge badge-outline">SEO</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h3 class="card-title">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Flutter App Developer
+                  </h3>
+                  <p class="exp-company">Aatman Infotech</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                    4 Months, 2025 - 2026
+                  </span>
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Gujarat, India
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc">
+                Built a cross-platform mobile application using Flutter, developing responsive UI screens and implementing core app functionality while collaborating on feature testing and bug resolution.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-outline">Flutter</span>
+                <span class="badge badge-outline">Dart</span>
+                <span class="badge badge-outline">Mobile UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h3 class="card-title">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Laravel Developer
+                  </h3>
+                  <p class="exp-company">Aatman Infotech</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                    2025 - 2026
+                  </span>
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Gujarat, India
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc">
+                Worked as a Laravel Developer for one year building dynamic, efficient web applications and admin panels, contributing to backend architecture, database design, and API development across multiple client projects.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-outline">Laravel</span>
+                <span class="badge badge-outline">Database Design</span>
+                <span class="badge badge-outline">REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h3 class="card-title">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    WordPress Developer — IPTV Website Design
+                  </h3>
+                  <p class="exp-company">Client Projects</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                    2024 - 2025
+                  </span>
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Remote
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc">
+                Developed fully functional IPTV websites featuring user-friendly interfaces, seamless streaming presentation, subscription workflows, and secure payment integration delivered on schedule.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-outline">WordPress</span>
+                <span class="badge badge-outline">WooCommerce</span>
+                <span class="badge badge-outline">Payment Integration</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h3 class="card-title">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Web Developer Intern
+                  </h3>
+                  <p class="exp-company">Web Development Training</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                    2023 - 2024
+                  </span>
+                  <span class="exp-meta-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Rajkot, India
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc">
+                Gained one year of hands-on experience creating dynamic, responsive web applications, assisting in feature development, testing, and modern web workflows.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-outline">HTML/CSS</span>
+                <span class="badge badge-outline">JavaScript</span>
+                <span class="badge badge-outline">PHP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education Subsection -->
+        <h3 class="subsection-heading reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Education
+        </h3>
+        <div class="stack-6">
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h4 class="card-title">Master of Science in Information Technology (M.Sc. IT)</h4>
+                  <p class="exp-company">Saurashtra University</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">2025 - 2027</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Pursuing M.Sc. in Information Technology to deepen expertise in software engineering, architecture, and modern web systems.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h4 class="card-title">Bachelor of Computer Applications (BCA)</h4>
+                  <p class="exp-company">Saurashtra University</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">2022 - 2025</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Completed BCA with a strong foundation in programming, database management, and web application development.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="exp-header">
+                <div>
+                  <h4 class="card-title">Higher Secondary Certificate (HSC)</h4>
+                  <p class="exp-company">Gujarat Board</p>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-meta-item">2020 - 2022</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container container-md">
+        <div class="section-header reveal">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            A selection of client websites and platforms showcasing my work in web development, WordPress, payment integrations, and responsive UI.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/img/portfolio/avcf.png" alt="AVCFUSA - Make a Donation" loading="lazy" />
+            </div>
+            <div class="card-header">
+              <h3 class="card-title">AVCFUSA — Make a Donation</h3>
+            </div>
+            <div class="card-body">
+              <p class="project-desc">
+                Built the AVCFUSA.org website using HTML, CSS, JavaScript, and PHP with Stripe payment gateway integration for an international faith-based organization, highlighting clean design and optimized performance.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-secondary">HTML/CSS</span>
+                <span class="badge badge-secondary">JavaScript</span>
+                <span class="badge badge-secondary">PHP</span>
+                <span class="badge badge-secondary">Stripe</span>
+              </div>
+              <div style="padding-top: 0.25rem;">
+                <button type="button" class="btn btn-outline btn-sm" data-preview-img="assets/img/portfolio/avcf.png" data-preview-title="AVCFUSA — Make a Donation" data-preview-desc="Built AVCFUSA.org using HTML, CSS, JavaScript, and PHP with Stripe payment integration to deliver a dynamic, responsive donation platform.">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/img/portfolio/bestusaiptv.png" alt="BestUSA IPTV" loading="lazy" />
+            </div>
+            <div class="card-header">
+              <h3 class="card-title">BestUSA IPTV</h3>
+            </div>
+            <div class="card-body">
+              <p class="project-desc">
+                Developed BestUSAIPTV.net using WordPress, focusing on a professional layout, fast load speeds, integrated subscription plans, and responsive navigation for higher conversions.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-secondary">WordPress</span>
+                <span class="badge badge-secondary">Responsive UI</span>
+                <span class="badge badge-secondary">Subscriptions</span>
+              </div>
+              <div style="padding-top: 0.25rem;">
+                <button type="button" class="btn btn-outline btn-sm" data-preview-img="assets/img/portfolio/bestusaiptv.png" data-preview-title="BestUSA IPTV" data-preview-desc="Developed BestUSAIPTV.net using WordPress with optimized speed, responsive layouts, and integrated subscription workflows.">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/img/portfolio/blackspiderstreams.png" alt="BlackSpider Streams" loading="lazy" />
+            </div>
+            <div class="card-header">
+              <h3 class="card-title">BlackSpider Streams</h3>
+            </div>
+            <div class="card-body">
+              <p class="project-desc">
+                Built BlackSpiderStreams.com using WordPress to deliver a sleek, dark-themed IPTV &amp; streaming platform with integrated pricing plans and intuitive customer navigation.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-secondary">WordPress</span>
+                <span class="badge badge-secondary">Dark UI</span>
+                <span class="badge badge-secondary">Pricing Plans</span>
+              </div>
+              <div style="padding-top: 0.25rem;">
+                <button type="button" class="btn btn-outline btn-sm" data-preview-img="assets/img/portfolio/blackspiderstreams.png" data-preview-title="BlackSpider Streams" data-preview-desc="Built BlackSpiderStreams.com using WordPress featuring a sleek dark-themed interface, responsive design, and integrated pricing plans.">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/img/portfolio/iptvotts.png" alt="IPTVOTTS" loading="lazy" />
+            </div>
+            <div class="card-header">
+              <h3 class="card-title">IPTVOTTS</h3>
+            </div>
+            <div class="card-body">
+              <p class="project-desc">
+                Designed and developed IPTVOTTS.com with WordPress to promote IPTV and OTT streaming services, featuring modern responsive layouts, speed optimization, and secure subscription management.
+              </p>
+              <div class="badge-group">
+                <span class="badge badge-secondary">WordPress</span>
+                <span class="badge badge-secondary">OTT Streaming</span>
+                <span class="badge badge-secondary">Payments</span>
+              </div>
+              <div style="padding-top: 0.25rem;">
+                <button type="button" class="btn btn-outline btn-sm" data-preview-img="assets/img/portfolio/iptvotts.png" data-preview-title="IPTVOTTS" data-preview-desc="Designed and developed IPTVOTTS.com using WordPress with optimized speed and integrated subscription management.">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container container-md">
+        <div class="section-header reveal">
+          <h2 class="section-title">Services</h2>
+          <p class="section-subtitle">
+            End-to-end web development, Laravel solutions, security hardening, hosting, and SEO content writing tailored for your business.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                Web Development
+              </h3>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Fast, responsive, and user-friendly websites and Laravel applications crafted with clean code, modern design, and strong performance.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                Web Security
+              </h3>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Complete website security solutions including malware removal, SSL setup, and ongoing monitoring to keep your site safe and stable 24/7.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M12 12v9"/><path d="m16 16-4-4-4 4"/></svg>
+                Web Hosting
+              </h3>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Secure, scalable, and high-speed hosting setup tailored to support your website's uptime, fast loading speeds, and data protection.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                WordPress Migration
+              </h3>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Seamlessly migrate your website to a new host or domain with zero downtime or data loss, preserving all files, databases, and SEO settings.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                E-Commerce Websites
+              </h3>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Secure, high-performing eCommerce platforms with modern design, seamless checkout, and integrated payment gateways to boost online sales.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <h3 class="card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                Content Writing
+              </h3>
+            </div>
+            <div class="card-body">
+              <p class="exp-desc" style="margin-bottom:0;">Engaging, SEO-optimized content for websites, blogs, and marketing materials that communicates your brand's message clearly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container container-md">
+        <div class="section-header reveal">
+          <h2 class="section-title">Client Testimonials</h2>
+          <p class="section-subtitle">
+            Feedback from clients and collaborators around the world.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card card-full reveal">
+            <div class="testimonial-stars" aria-label="4.5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Really Really Good! The website was delivered exactly as promised. The design is modern, user-friendly, and fully functional. The communication was smooth, and the project was completed on time. Highly recommend for anyone looking for a professional IPTV website!"
+            </p>
+            <div class="testimonial-author">
+              <img src="assets/img/person/blackspider.png" alt="Black Spider" loading="lazy" />
+              <div>
+                <div class="testimonial-name">Black Spider</div>
+                <div class="testimonial-location">Caribbean Netherlands</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-full reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Kuldeep developed our website using HTML, CSS, and PHP, creating a clean, responsive, and fully functional site with Stripe payment gateway integration. The project was delivered on time, with excellent communication and attention to detail."
+            </p>
+            <div class="testimonial-author">
+              <img src="assets/img/person/avcf.jpeg" alt="Avcf Usa" loading="lazy" />
+              <div>
+                <div class="testimonial-name">Avcf Usa</div>
+                <div class="testimonial-location">Folsom, CA, USA</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-full reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "I had the pleasure of working with Kuldeep, and I must say, his writing skills are truly good. His ability to craft well-researched, engaging, and insightful articles is commendable and keeps the reader's interest intact from start to finish."
+            </p>
+            <div class="testimonial-author">
+              <img src="assets/img/person/digital.png" alt="Bhaskarm" loading="lazy" />
+              <div>
+                <div class="testimonial-name">Bhaskarm</div>
+                <div class="testimonial-location">India</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-full reveal">
+            <div class="testimonial-stars" aria-label="4.5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Kuldeep developed our IPTV website using WordPress with a user-friendly interface, seamless streaming, and secure payment integration. The project was delivered on time, with excellent communication and professional expertise."
+            </p>
+            <div class="testimonial-author">
+              <img src="assets/img/person/iptvotts.png" alt="Iptv Otts" loading="lazy" />
+              <div>
+                <div class="testimonial-name">Iptv Otts</div>
+                <div class="testimonial-location">India</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container container-sm">
+        <div class="section-header reveal">
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-subtitle">
+            Ready to bring your next project to life? Let's discuss how my expertise in Laravel, WordPress, and web development can help achieve your goals.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="stack-6">
+            <div class="card card-full reveal">
+              <div class="contact-info-item">
+                <div class="contact-icon-wrap">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <a href="mailto:kuldeepsapariya821@gmail.com" class="contact-value">kuldeepsapariya821@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-full reveal">
+              <div class="contact-info-item">
+                <div class="contact-icon-wrap">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Phone / WhatsApp</div>
+                  <a href="https://wa.me/919426062821" target="_blank" rel="noopener" class="contact-value">+91 94260 62821</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-full reveal">
+              <div class="contact-info-item">
+                <div class="contact-icon-wrap">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <p class="contact-value">Rajkot, Gujarat, India (Available for Remote Work)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card contact-illustration-card reveal">
+            <img src="assets/img/services/contact-dark.jpg" alt="Contact Illustration" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container container-sm">
+      <h3 class="footer-name">Kuldeep Sapariya</h3>
+      <p class="footer-tagline">Web Developer | Laravel Specialist | WordPress &amp; UI/UX Designer</p>
+      <div class="footer-socials">
+        <a href="https://github.com/kuldeepsapariya" target="_blank" rel="noopener" class="social-circle" aria-label="GitHub">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/kuldeep-sapariya-14b1362b9/" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://x.com/KuldeepS821" target="_blank" rel="noopener" class="social-circle" aria-label="X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/kuldeep_sapariya_/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Kuldeep Sapariya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Project Preview Modal -->
+  <div class="modal-backdrop" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title" style="font-size: 1.05rem; font-weight: 600;">Project Preview</h3>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close preview">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img id="modal-img" class="modal-img" src="" alt="" />
+        <p id="modal-desc" class="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17840273614"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17840273614');
+    gtag('event', 'conversion', {'send_to': 'AW-17840273614/pkjnCNCIzdkbEM7x87pC'});
+  </script>
 </body>
-
 </html>
